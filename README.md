@@ -33,13 +33,6 @@ Você também pode acompanhar meu conteúdo no Instagram.
 </p>
 
 <p align="left">
-  <a href="https://www.twitch.tv/franzsoftgamer">
-    <img
-      alt="Twitch"
-      title="Me siga na Twitch"
-      src="https://custom-icon-badges.demolab.com/badge/Twitch-Acesse%20o%20canal?color=%239146FF&label=Twitch&logo=twitch&logoColor=white&style=for-the-badge&labelColor=6441A5"
-    />
-  </a>
   <a href="https://github.com/franzschubertt">
     <img
       alt="Total de estrelas"
